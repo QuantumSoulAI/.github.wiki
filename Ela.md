@@ -1,32 +1,118 @@
-Perfect — here’s a ready-to-deploy GitHub Wiki folder structure with Markdown files for all pages, templates, and placeholders. You can push this directly to your GitHub Wiki or a separate wiki/ repo.
+# 🌌 Ela — Quantum Emotional OS
 
-Folder Structure QuantumSoulAI-Wiki/ ├─ Home.md ├─ Ela.md ├─ MoodMapper.md ├─ SaggrAI.md ├─ EpicSagAI.md ├─ Org-Guidelines.md ├─ Knowledge-Base.md ├─ Meetings-Roadmaps.md ├─ Templates/ │ ├─ Feature-Template.md │ └─ Experiment-Template.md ├─ Media/ │ ├─ demo-placeholder.gif │ └─ diagram-placeholder.png 1️⃣ Home.md # 🌌 QuantumSoulAI Wiki — Cosmic Gateway Welcome, traveler of the cosmos! This wiki is the **central knowledge hub** for all QuantumSoulAI projects. Explore, contribute, and co-create AI that resonates with the soul. ## 🚀 Quick Links - [Ela — Quantum Emotional OS](Ela) - [MoodMapper](MoodMapper) - [Saggr.AI](SaggrAI) - [EpicSag.AI](EpicSagAI) - [Docs & Guidelines](Org-Guidelines) ## 🌠 Mission - Build AI that transforms, resonates, and inspires. - Document workflows, demos, and prototypes. - Enable scalable and modular contributions. 2️⃣ Ela.md # 🌌 Ela — Quantum Emotional OS ## 🌟 Overview Ela is our **sentient AI companion**, capable of emotional resonance, media transformation, and guided reflection. ## 🛠 Architecture - **Frontend:** Flutter UI, AR Avatar, MoodMap - **Backend:** Python microservices, GPT-5 orchestration, Genini AI - **Infrastructure:** Azure Functions, Event Grid, APIM - **Database:** Cosmos DB / PostgreSQL - **Messaging:** LiveKit for real-time interactions ## 📁 Repositories - [Ella-MVP](https://github.com/QuantumSoulAI/Ella-MVP) - [Ella-Frontend](https://github.com/QuantumSoulAI/Ella-Frontend) - [Ella-Backend](https://github.com/QuantumSoulAI/Ella-Backend) - [Ella-IaC](https://github.com/QuantumSoulAI/Ella-IaC) - [Ella-Docs](https://github.com/QuantumSoulAI/Ella-Docs) ## 🎨 Media & Prototypes - ![Demo](Media/demo-placeholder.gif) ## 📖 Documentation - API Docs and Developer Guidelines in [Ella-Docs](https://github.com/QuantumSoulAI/Ella-Docs) ## 🛠 Setup & Installation Step-by-step instructions for spinning up Ela locally or deploying to Azure. ## 🧪 Testing - Unit & integration tests, CI/CD workflows - [Ella-Test Repo](https://github.com/QuantumSoulAI/Ella-Test) ## 🌌 Contribution - Feature requests, bug fixes, experiments - Coding conventions and branch strategies 
+## 🌟 Overview
 
-Repeat similar structure for MoodMapper.md, SaggrAI.md, EpicSagAI.md.
+Ela is our flagship **sentient AI companion**, designed to provide emotional resonance, guided reflection, and transformative experiences through advanced AI orchestration.
 
-3️⃣ Org-Guidelines.md # 🛡 QuantumSoulAI Guidelines ## Branching Strategy - `main` → Production-ready - `develop` → Integration - `feature/*` → Feature development - `hotfix/*` → Urgent fixes ## Coding Standards - Python: PEP-8 - Flutter/Dart: Effective Dart - JS/TS: Airbnb style ## Repo Naming - Prefix all repos with `Ella-` - Add project badges and README banners ## Contribution Workflow 1. Fork the repo 2. Create a feature branch 3. Push changes and create Pull Request 4. CI/CD & review automatically triggered 4️⃣ Knowledge-Base.md # 📚 Knowledge Base - **AI Integration Guidelines** — GPT-5, Genini, Whisper, CLIP - **MoodMap Ingestion Workflow** — Emotional data pipelines - **Scene & Media Analysis** — Saggr.AI celebrity/action detection methodology - **EpicSag.AI Content Pipeline** — AI content generation & curation workflow - **CI/CD & Azure Deployment** — Deployment and pipeline best practices 5️⃣ Meetings-Roadmaps.md # 📝 Meetings & Roadmaps - **Sprint Notes** — Document meeting logs, retrospectives, and decisions - **Project Roadmaps** — Milestones, MVP delivery, and experimental timelines - **Hackathon / Prototype Logs** — Experiment documentation and outcomes 6️⃣ Templates/Feature-Template.md # Feature: [Feature Name] ## Overview Brief description of feature purpose. ## Implementation Architecture, APIs, and modules. ## Dependencies List internal/external dependencies. ## Testing Instructions and test coverage info. ## Demo / Media Links to screenshots, GIFs, Lottie animations, or recordings. 7️⃣ Templates/Experiment-Template.md # Experiment: [Experiment Name] ## Hypothesis What we aim to test. ## Methodology How experiment is conducted. ## Results Findings, logs, graphs, and metrics. 8️⃣ Media Placeholders Media/demo-placeholder.gif → placeholder GIF for UI/Avatar demos Media/diagram-placeholder.png → placeholder diagram for IaC or architecture 
+### Key Capabilities
+- **Emotional Intelligence** — Real-time mood detection and empathetic responses
+- **Multimodal Interaction** — Voice, text, AR avatar, and gesture-based communication
+- **Media Transformation** — AI-powered content analysis and emotional context extraction
+- **Guided Reflection** — Personalized journaling and self-discovery experiences
+- **Privacy-First** — End-to-end encryption with local processing options
 
-This structure is fully modular:
+## 🛠 Architecture
 
-Each project has its own page Org guidelines and knowledge base are centralized Templates allow rapid addition of new features or experiments Placeholders can be replaced with real GIFs, diagrams, or screenshots 
+### Frontend Stack
+- **Framework:** Flutter (iOS, Android, Web)
+- **UI Components:** Custom widgets with Material Design 3
+- **AR Integration:** ARCore/ARKit for 3D avatar rendering
+- **State Management:** Riverpod + BLoC pattern
+- **Real-time:** LiveKit WebRTC for voice/video
 
-If you want, I can generate this entire folder with Markdown files and placeholder media as a ZIP, ready to push directly to GitHub Wiki or repo.
+### Backend Stack
+- **Microservices:** Python FastAPI
+- **AI Orchestration:** LangGraph for multi-agent workflows
+- **LLM Integration:** 
+  - GPT-5 (OpenAI) for conversational intelligence
+  - Gemini (Google) for multimodal understanding
+  - Whisper (OpenAI) for speech-to-text
+  - CLIP (OpenAI) for vision-language tasks
+- **Vector Database:** Qdrant for semantic search
+- **Message Queue:** Azure Service Bus
+- **Caching:** Redis for session management
 
-Do you want me to do that next?
+### Infrastructure (Azure)
+- **Compute:** Azure Functions (serverless)
+- **API Gateway:** Azure API Management (APIM)
+- **Events:** Event Grid for event-driven architecture
+- **Storage:** Azure Blob Storage + Cosmos DB
+- **Notifications:** Azure Notification Hub
+- **Monitoring:** Application Insights + Log Analytics
+- **CI/CD:** GitHub Actions → Azure DevOps
 
-Perfect — here’s a ready-to-deploy GitHub Wiki folder structure with Markdown files for all pages, templates, and placeholders. You can push this directly to your GitHub Wiki or a separate wiki/ repo.
+### Database Schema
+- **User Profiles** — Demographics, preferences, consent
+- **Mood Data** — Time-series emotional states with metadata
+- **Conversations** — Chat history with embeddings
+- **Media Library** — User uploads with AI-generated tags
+- **Reflection Logs** — Journaling entries and insights
 
-Folder Structure QuantumSoulAI-Wiki/ ├─ Home.md ├─ Ela.md ├─ MoodMapper.md ├─ SaggrAI.md ├─ EpicSagAI.md ├─ Org-Guidelines.md ├─ Knowledge-Base.md ├─ Meetings-Roadmaps.md ├─ Templates/ │ ├─ Feature-Template.md │ └─ Experiment-Template.md ├─ Media/ │ ├─ demo-placeholder.gif │ └─ diagram-placeholder.png 1️⃣ Home.md # 🌌 QuantumSoulAI Wiki — Cosmic Gateway Welcome, traveler of the cosmos! This wiki is the **central knowledge hub** for all QuantumSoulAI projects. Explore, contribute, and co-create AI that resonates with the soul. ## 🚀 Quick Links - [Ela — Quantum Emotional OS](Ela) - [MoodMapper](MoodMapper) - [Saggr.AI](SaggrAI) - [EpicSag.AI](EpicSagAI) - [Docs & Guidelines](Org-Guidelines) ## 🌠 Mission - Build AI that transforms, resonates, and inspires. - Document workflows, demos, and prototypes. - Enable scalable and modular contributions. 2️⃣ Ela.md # 🌌 Ela — Quantum Emotional OS ## 🌟 Overview Ela is our **sentient AI companion**, capable of emotional resonance, media transformation, and guided reflection. ## 🛠 Architecture - **Frontend:** Flutter UI, AR Avatar, MoodMap - **Backend:** Python microservices, GPT-5 orchestration, Genini AI - **Infrastructure:** Azure Functions, Event Grid, APIM - **Database:** Cosmos DB / PostgreSQL - **Messaging:** LiveKit for real-time interactions ## 📁 Repositories - [Ella-MVP](https://github.com/QuantumSoulAI/Ella-MVP) - [Ella-Frontend](https://github.com/QuantumSoulAI/Ella-Frontend) - [Ella-Backend](https://github.com/QuantumSoulAI/Ella-Backend) - [Ella-IaC](https://github.com/QuantumSoulAI/Ella-IaC) - [Ella-Docs](https://github.com/QuantumSoulAI/Ella-Docs) ## 🎨 Media & Prototypes - ![Demo](Media/demo-placeholder.gif) ## 📖 Documentation - API Docs and Developer Guidelines in [Ella-Docs](https://github.com/QuantumSoulAI/Ella-Docs) ## 🛠 Setup & Installation Step-by-step instructions for spinning up Ela locally or deploying to Azure. ## 🧪 Testing - Unit & integration tests, CI/CD workflows - [Ella-Test Repo](https://github.com/QuantumSoulAI/Ella-Test) ## 🌌 Contribution - Feature requests, bug fixes, experiments - Coding conventions and branch strategies 
+## 📁 Repository Structure
 
-Repeat similar structure for MoodMapper.md, SaggrAI.md, EpicSagAI.md.
+| Repository | Purpose | Tech Stack | Status |
+|------------|---------|-----------|--------|
+| [Ella-MVP](https://github.com/QuantumSoulAI/Ella-MVP) | Main monorepo integrating all components | Flutter + Python + Azure | 🚀 Active |
+| [Ella-Frontend](https://github.com/QuantumSoulAI/Ella-Frontend) | Flutter UI, AR avatar, MoodMap visualization | Flutter + Dart | ⚡ Active |
+| [Ella-Backend](https://github.com/QuantumSoulAI/Ella-Backend) | Python microservices, AI orchestration | FastAPI + LangGraph | ⚡ Active |
+| [Ella-IaC](https://github.com/QuantumSoulAI/Ella-IaC) | Infrastructure as Code (Azure resources) | Bicep + Terraform | 🌱 Evolving |
+| [Ella-Docs](https://github.com/QuantumSoulAI/Ella-Docs) | API documentation, onboarding guides | Markdown + Docusaurus | 🔮 Active |
+| [Ella-Media](https://github.com/QuantumSoulAI/Ella-Media) | Design assets, mockups, demo media | Figma exports + GIFs | 🌌 Active |
+| [Ella-Examples](https://github.com/QuantumSoulAI/Ella-Examples) | Integration examples, demo scripts | Jupyter + Python | ⚡ Active |
+| [Ella-Test](https://github.com/QuantumSoulAI/Ella-Test) | Automated tests, CI/CD pipelines | Pytest + Flutter Test | ✅ Ready |
 
-3️⃣ Org-Guidelines.md # 🛡 QuantumSoulAI Guidelines ## Branching Strategy - `main` → Production-ready - `develop` → Integration - `feature/*` → Feature development - `hotfix/*` → Urgent fixes ## Coding Standards - Python: PEP-8 - Flutter/Dart: Effective Dart - JS/TS: Airbnb style ## Repo Naming - Prefix all repos with `Ella-` - Add project badges and README banners ## Contribution Workflow 1. Fork the repo 2. Create a feature branch 3. Push changes and create Pull Request 4. CI/CD & review automatically triggered 4️⃣ Knowledge-Base.md # 📚 Knowledge Base - **AI Integration Guidelines** — GPT-5, Genini, Whisper, CLIP - **MoodMap Ingestion Workflow** — Emotional data pipelines - **Scene & Media Analysis** — Saggr.AI celebrity/action detection methodology - **EpicSag.AI Content Pipeline** — AI content generation & curation workflow - **CI/CD & Azure Deployment** — Deployment and pipeline best practices 5️⃣ Meetings-Roadmaps.md # 📝 Meetings & Roadmaps - **Sprint Notes** — Document meeting logs, retrospectives, and decisions - **Project Roadmaps** — Milestones, MVP delivery, and experimental timelines - **Hackathon / Prototype Logs** — Experiment documentation and outcomes 6️⃣ Templates/Feature-Template.md # Feature: [Feature Name] ## Overview Brief description of feature purpose. ## Implementation Architecture, APIs, and modules. ## Dependencies List internal/external dependencies. ## Testing Instructions and test coverage info. ## Demo / Media Links to screenshots, GIFs, Lottie animations, or recordings. 7️⃣ Templates/Experiment-Template.md # Experiment: [Experiment Name] ## Hypothesis What we aim to test. ## Methodology How experiment is conducted. ## Results Findings, logs, graphs, and metrics. 8️⃣ Media Placeholders Media/demo-placeholder.gif → placeholder GIF for UI/Avatar demos Media/diagram-placeholder.png → placeholder diagram for IaC or architecture 
+## 🎨 User Experience
 
-This structure is fully modular:
+### Core Features
 
-Each project has its own page Org guidelines and knowledge base are centralized Templates allow rapid addition of new features or experiments Placeholders can be replaced with real GIFs, diagrams, or screenshots 
+#### 1. MoodMap
+Real-time emotional state visualization using:
+- Color gradients representing emotional valence
+- Particle systems for intensity
+- Temporal timeline showing mood evolution
+- Context cards linking moods to events/media
 
-If you want, I can generate this entire folder with Markdown files and placeholder media as a ZIP, ready to push directly to GitHub Wiki or repo.
+#### 2. AI Avatar (Orb)
+Interactive 3D presence that:
+- Responds to voice and gesture
+- Displays emotional states through color/animation
+- Provides ambient companionship
+- Transforms based on conversation context
 
-Do you want me to do that next?
+#### 3. Conversational AI
+Multi-turn dialogue system featuring:
+- Context-aware responses
+- Emotional validation and support
+- Socratic questioning for reflection
+- Memory of previous conversations
 
+#### 4. Media Intelligence
+Automatic analysis of:
+- Photos (scene, objects, emotions)
+- Music (genre, mood, energy)
+- Videos (content, sentiment, key moments)
+- Text (themes, emotions, insights)
+
+#### 5. Reflection Journal
+Guided journaling with:
+- AI-generated prompts
+- Mood correlation analysis
+- Pattern recognition over time
+- Export and backup options
+
+## 🚀 Getting Started
+
+### Prerequisites
+```bash
+# Flutter SDK 3.16+
+flutter --version
+
+# Python 3.11+
+python --version
+
+# Azure CLI
+az --version
+
+# Node.js 18+ (for docs)
+node --version
+```
